@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Vzdelavaci-portal/Algorithm/main/assets/banners/banner.png" alt="Algorithm Wiki Banner" width="100%">
+</p>
+
 # 🧠 Algorithm Wiki
 
 Welcome to the official **Algorithm Wiki**.
