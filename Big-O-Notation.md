@@ -92,7 +92,7 @@ As the input grows, inefficient algorithms become dramatically slower.
 
 ## 🧠 Understanding the Most Common Complexities
 
-### O(1) — Constant Time
+### O(1) - Constant Time
 
 The execution time never changes.
 
@@ -102,7 +102,7 @@ Example:
 
 ---
 
-### O(log n) — Logarithmic Time
+### O(log n) - Logarithmic Time
 
 The problem size is repeatedly divided.
 
@@ -112,7 +112,7 @@ Example:
 
 ---
 
-### O(n) — Linear Time
+### O(n) - Linear Time
 
 Every element is processed once.
 
@@ -122,7 +122,7 @@ Example:
 
 ---
 
-### O(n log n) — Linearithmic Time
+### O(n log n) - Linearithmic Time
 
 Common in efficient sorting algorithms.
 
@@ -134,7 +134,7 @@ Examples:
 
 ---
 
-### O(n²) — Quadratic Time
+### O(n²) - Quadratic Time
 
 Every element is compared with many others.
 
